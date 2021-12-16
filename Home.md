@@ -22,5 +22,7 @@ once everything is done the video will be found available at /saved/videos with 
 <table>
   <tr>
     <td align="center"><a href="https://github.com/MohamedBakoush"><img src="https://avatars.githubusercontent.com/u/29023819?v=4" width="100px;" alt=""/><br /><sub><b>Mohamed Bakoush</b></sub></a><br /><a href="https://github.com/MohamedBakoush/WatchVideoByLink/commits?author=MohamedBakoush" title="Code">💻</a></td>
+    <td align="center"><a href="https://github.com/ksplatdev"><img src="https://avatars.githubusercontent.com/u/63369542?v=4" width="100px;" alt=""/><br /><sub><b>ksplatdev</b></sub></a><br /><a href="https://github.com/MohamedBakoush/WatchVideoByLink/commits?author=ksplatdev" title="Code">💻</a></td>
+
   </tr>
 </table>
