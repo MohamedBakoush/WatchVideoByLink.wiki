@@ -22,11 +22,10 @@ Navigate to the folder you created in step 2:
 cd WatchVideoByLink
 ```
 
-Then, run the following commands:
+Then, run the following command:
 
 ```
-docker build -t watchvideobylink .
-docker run -p 8080:8080 watchvideobylink
+docker-compose up   
 ```
 
 You should see a wall of logging output from the containers being launched on your machine. Once this output slows, you should have a running instance of WatchVideoByLink on your local machine! 
