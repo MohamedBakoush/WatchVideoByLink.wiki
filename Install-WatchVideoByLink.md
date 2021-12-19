@@ -14,6 +14,8 @@ Clone repo in your terminal with the following command:
 git clone https://github.com/MohamedBakoush/WatchVideoByLink.git
 ```
 
+Once that command completes successfully, you should see a new WatchVideoByLink folder in your current directory.
+
 ### 3. Launch Through Docker
 
 Navigate to the folder you created in step 2:
