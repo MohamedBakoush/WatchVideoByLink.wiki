@@ -65,19 +65,10 @@ Alternatively you may download and unpack the [zip](https://github.com/MohamedBa
 npm install
 ```
 
-**FFmpeg**
+(Optinal) **Untrunc** - Restore failed video downloads - may achieve undesired results.
 
-- **macOS**: Run `brew install ffmpeg`
-- **Windows**: Installed via `npm install`
-- **Linux**: Installed via `npm install`
-
-(Optinal) **Untrunc** - Restore failed video downloads
-
-- **macOS**: Installed via [anthwlock/untrunc](https://github.com/anthwlock/untrunc)
-- **Windows**: Installed via [anthwlock/untrunc](https://github.com/anthwlock/untrunc/releases)
-- **Linux**: Installed via [anthwlock/untrunc](https://github.com/anthwlock/untrunc)
+- Install via [anthwlock/untrunc](https://github.com/anthwlock/untrunc)
     1. Once downloaded manualy drop all Untrunc files in WatchVideoByLink's directory. 
-- **Warning** using Untrunc may achieve undesired results
 
 ### 3. Build necessary tasks
 
