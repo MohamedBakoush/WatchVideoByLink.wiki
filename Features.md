@@ -32,19 +32,22 @@
     - Displayed by Video Thumbnail, Video Title
       - When a video thumbnail gets hovered over a series of images from the video will be displayed to show what the video is about
       - When a video thumbnail gets clicked it will redirect the user to the specified video
+    - Displayed video duration
   - Folder
     - Create Folder
       - Choose Title
     - Displayed by Folder Icon, selected Folder title
       - When a folder gets clicked it will display folder content
+  - Menu: Video
+    - Download video locally
   - Menu: Video/Folder
     - Get sharable link button (only for video)
       - If clicked the video URL link will be copied for ease of shareability
     - Edit button
       - If clicked Edit mode will be shown with such features as 
-        - Change video title
+        - Change video/folder title
         - Deletes video or folder content when clicked plus all its data permanently from the system
-    - Change video title
+    - Change video/folder title
   - Drag Drop Folder/Video
     - When a video/folder gets dragged over target Folder
       - Table layout
