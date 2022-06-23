@@ -83,3 +83,9 @@ npm start
 ```
 
 Then open `http://localhost:8080` in your preferred browser.
+
+or run WatchVideoByLink as a desktop application.
+
+```
+npm run electron
+```
