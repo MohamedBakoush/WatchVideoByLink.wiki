@@ -3,7 +3,7 @@
   <big><strong>WatchVideoByLink</strong></big>
 </h1>
 
-A web-app that allows you to watch, download and organize public video URLs.
+Video Archival and Media Streaming Service for Public Video URLs, WatchVideoByLink, is to facilitate gathering any desired publicly available video in a custom video player with complementary attributes. These attributes maximise the viewing pleasure of a selected video with the ability to store and organise any desired length of video for personal use.
 
 ### How WatchVideoByLink works
 
