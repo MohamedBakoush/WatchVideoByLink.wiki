@@ -11,7 +11,7 @@
     - Option to Generate video compression
     - Option to Generate thumbnails & video compression
 - Upload a video to the system
-  - Max 1GB per video file
+  - Max 2GB per video file
 - Video players
   - Video Type: WebM/MP4 Supports:
     - .mp4 / .webm files
